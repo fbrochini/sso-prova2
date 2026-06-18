@@ -1,0 +1,17 @@
+[
+    {
+        "usuario": "administrador",
+        "senha": "$2b$12$4JQbNFSpKLtc3kQTbmZHU.Qqx3jdMIUJHWDKkA/0LjmzFDCAyIU7G",
+        "perfil": "admin"
+    },
+    {
+        "usuario": "analista",
+        "senha": "$2b$12$0SXs7eOTIUbsCV6l9T9pm.oOeMb4QC1lGPiy4ClhqqGaTnklWq21i",
+        "perfil": "analista"
+    },
+    {
+        "usuario": "visitante",
+        "senha": "$2b$12$p70A2mH/iUMgKzUd3v8yieElacJgg4x7S7gYHd6ZLh7k8jgvwkry2",
+        "perfil": "visitante"
+    }
+]
