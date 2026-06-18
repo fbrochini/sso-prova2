@@ -3,7 +3,6 @@ import json
 import os
 from datetime import datetime
 
-
 ARQUIVO_BLOCKCHAIN = "blockchain/chain.json"
 
 
@@ -16,12 +15,11 @@ class Blockchain:
             with open(ARQUIVO_BLOCKCHAIN, "r") as arquivo:
                 try:
                     self.chain = json.load(arquivo)
-                except:
+                except json.JSONDecodeError:
                     self.chain = []
 
         if len(self.chain) == 0:
             self.criar_bloco_genesis()
-
 
     def calcular_hash(self, bloco):
 
@@ -33,7 +31,6 @@ class Blockchain:
         )
 
         return hashlib.sha256(dados.encode()).hexdigest()
-
 
     def criar_bloco_genesis(self):
 
@@ -50,21 +47,15 @@ class Blockchain:
 
         self.salvar()
 
-
     def adicionar_bloco(self, evento):
 
         anterior = self.chain[-1]
 
         bloco = {
-
             "id": len(self.chain) + 1,
-
             "timestamp": datetime.now().isoformat(),
-
             "evento": evento,
-
             "hash_anterior": anterior["hash_atual"]
-
         }
 
         bloco["hash_atual"] = self.calcular_hash(bloco)
@@ -73,40 +64,35 @@ class Blockchain:
 
         self.salvar()
 
-
     def salvar(self):
 
         with open(ARQUIVO_BLOCKCHAIN, "w") as arquivo:
-
             json.dump(self.chain, arquivo, indent=4)
-
 
     def validar(self):
 
-        for i in range(1, len(self.chain)):
+        for i in range(len(self.chain)):
 
-            atual = self.chain[i]
-
-            anterior = self.chain[i-1]
+            bloco = self.chain[i]
 
             hash_calculado = self.calcular_hash({
-
-                "id": atual["id"],
-
-                "timestamp": atual["timestamp"],
-
-                "evento": atual["evento"],
-
-                "hash_anterior": atual["hash_anterior"]
-
+                "id": bloco["id"],
+                "timestamp": bloco["timestamp"],
+                "evento": bloco["evento"],
+                "hash_anterior": bloco["hash_anterior"]
             })
 
-            if hash_calculado != atual["hash_atual"]:
+            if hash_calculado != bloco["hash_atual"]:
+                return False, f"Bloco {bloco['id']} foi adulterado."
 
-                return False
+            if i > 0:
 
-            if atual["hash_anterior"] != anterior["hash_atual"]:
+                anterior = self.chain[i - 1]
 
-                return False
+                if bloco["hash_anterior"] != anterior["hash_atual"]:
+                    return False, (
+                        f"Encadeamento quebrado entre os blocos "
+                        f"{anterior['id']} e {bloco['id']}."
+                    )
 
-        return True
+        return True, "Blockchain íntegra."
