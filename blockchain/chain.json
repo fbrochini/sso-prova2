@@ -117,5 +117,40 @@
         "evento": "Login realizado por administrador",
         "hash_anterior": "3ab7c8f9a9605fc05d9430912b1c660d7befce1e030c814ea5f751feb43d67e7",
         "hash_atual": "6d6fa7d62d1ea7ecfc114287a8d7e3e283fe57ca493e380f364bff8967877809"
+    },
+    {
+        "id": 18,
+        "timestamp": "2026-06-17T21:42:55.797161",
+        "evento": "Arquivo criado: arquivo2.txt",
+        "hash_anterior": "6d6fa7d62d1ea7ecfc114287a8d7e3e283fe57ca493e380f364bff8967877809",
+        "hash_atual": "3736c6290017f2c4a5445bc2353764113f0a08ed217a09ba1cb6b0c26c54f14a"
+    },
+    {
+        "id": 19,
+        "timestamp": "2026-06-17T21:42:55.799699",
+        "evento": "Arquivo criado: arquivo1.txt",
+        "hash_anterior": "3736c6290017f2c4a5445bc2353764113f0a08ed217a09ba1cb6b0c26c54f14a",
+        "hash_atual": "5a9d387cbf6b5235f05a69d74a163132ef41c8e05de076f93909b8e3a04a7560"
+    },
+    {
+        "id": 20,
+        "timestamp": "2026-06-17T21:48:18.411265",
+        "evento": "Arquivo alterado: arquivo1.txt",
+        "hash_anterior": "5a9d387cbf6b5235f05a69d74a163132ef41c8e05de076f93909b8e3a04a7560",
+        "hash_atual": "a593e5de0800acfb5dfb4c7caaedb5a41a54f5671a19ab176bd468e1a316d730"
+    },
+    {
+        "id": 21,
+        "timestamp": "2026-06-18T16:00:46.326287",
+        "evento": "Arquivo criado: novo.txt",
+        "hash_anterior": "a593e5de0800acfb5dfb4c7caaedb5a41a54f5671a19ab176bd468e1a316d730",
+        "hash_atual": "023de2110fe45033b79e4fd5c8f0d25e082433cb65a38de5f01bbcd1293d7ae1"
+    },
+    {
+        "id": 22,
+        "timestamp": "2026-06-18T16:01:02.904437",
+        "evento": "Arquivo removido: arquivo2.txt",
+        "hash_anterior": "023de2110fe45033b79e4fd5c8f0d25e082433cb65a38de5f01bbcd1293d7ae1",
+        "hash_atual": "3d40d68b99913e6577ffa8bc3018870f7ee975a18b4112224c0cf3b2682d5d29"
     }
 ]
