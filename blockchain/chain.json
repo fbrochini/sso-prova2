@@ -152,5 +152,40 @@
         "evento": "Arquivo removido: arquivo2.txt",
         "hash_anterior": "023de2110fe45033b79e4fd5c8f0d25e082433cb65a38de5f01bbcd1293d7ae1",
         "hash_atual": "3d40d68b99913e6577ffa8bc3018870f7ee975a18b4112224c0cf3b2682d5d29"
+    },
+    {
+        "id": 23,
+        "timestamp": "2026-06-18T16:05:39.989370",
+        "evento": "Arquivo criado: teste.txt\nHash: 06394af259db19355ccf0b668c77ec0fdd9b8d5aa388d848e1bb5959e80e2a24",
+        "hash_anterior": "3d40d68b99913e6577ffa8bc3018870f7ee975a18b4112224c0cf3b2682d5d29",
+        "hash_atual": "54e4f937eea4545678c8837589f266d348140afb93b4f429c41a1c7d6e2afee2"
+    },
+    {
+        "id": 24,
+        "timestamp": "2026-06-18T16:06:10.000668",
+        "evento": "Arquivo alterado: teste.txt\nHash antigo: 06394af259db19355ccf0b668c77ec0fdd9b8d5aa388d848e1bb5959e80e2a24\nHash novo: 75a3198abc7a99324c7522d2758c8c7702e03264fb14791519153b75ab1680e4",
+        "hash_anterior": "54e4f937eea4545678c8837589f266d348140afb93b4f429c41a1c7d6e2afee2",
+        "hash_atual": "4a67fe09d8f967b9d71dc1ff12698b8c1b547d02a43f753381c974403b4627c8"
+    },
+    {
+        "id": 25,
+        "timestamp": "2026-06-18T16:06:20.003134",
+        "evento": "Arquivo removido: teste.txt\nHash anterior: 75a3198abc7a99324c7522d2758c8c7702e03264fb14791519153b75ab1680e4",
+        "hash_anterior": "4a67fe09d8f967b9d71dc1ff12698b8c1b547d02a43f753381c974403b4627c8",
+        "hash_atual": "cdfdd8a31102dc33da980618799f1de7175c71167b439c410e4b2fd277cf4355"
+    },
+    {
+        "id": 26,
+        "timestamp": "2026-06-18T16:15:58.070161",
+        "evento": "Backup criptografado executado com sucesso.",
+        "hash_anterior": "cdfdd8a31102dc33da980618799f1de7175c71167b439c410e4b2fd277cf4355",
+        "hash_atual": "598806f3b0bb76efc65ad99c06ef654f39321f77d8a1a1b944b2a1443e95cf2e"
+    },
+    {
+        "id": 27,
+        "timestamp": "2026-06-18T16:17:29.620379",
+        "evento": "Relat\u00f3rio de auditoria gerado: auditoria_20260618_161729.txt",
+        "hash_anterior": "598806f3b0bb76efc65ad99c06ef654f39321f77d8a1a1b944b2a1443e95cf2e",
+        "hash_atual": "31c142a36b6010315a46dff16b8f396456e135553b60f65acb351c4479027ec2"
     }
 ]
